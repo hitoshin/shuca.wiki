@@ -1,2 +1,2 @@
-* Document
+* [Document](./Document)
 * [Manual](./Manual)
