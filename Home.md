@@ -1,3 +1,5 @@
+# Shuca Manual
+
 ## Options
 
 |Short|Long|Specification|Default|
