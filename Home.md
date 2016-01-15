@@ -1,6 +1,7 @@
 ## Options
 
 |Short|Long|Specification|Default|
+|:-|:-|:-|:-|
 |-d|--dict|Set an external dictionary|Use an internal dictionary|
 |-e|--english|Assume English texts as an input|Use Japanese mode|
 |-l|--length|Set the summarization length|150|
